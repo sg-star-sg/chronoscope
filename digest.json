@@ -1,132 +1,104 @@
 {
-  "generatedAt": "2026-12-25T19:05:55.886189+00:00",
-  "dateLabel": "December 25, 2026",
+  "generatedAt": "2026-12-26T17:52:31.857683+00:00",
+  "dateLabel": "December 26, 2026",
   "items": [
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "category": "economy",
-      "sourceName": "BBC Business",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Christmas: Jonathan, Fayemi urge Nigerians to embrace love, unity",
-      "summary": "Christmas: Jonathan, Fayemi urge Nigerians to embrace love, unity",
-      "category": "world",
-      "sourceName": "Premium Times Nigeria",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemMyc0dlVktjSGd1aUl3NGw0U0FtTFNxTDdfN1FvVU13VGpiOEZsTm9RUGU5anRoZDNPMVdfYXBSbDlZMmxSOGtHZVZmMlc2RHpyNTVTbU1TNkd6WWpRVEF1WWVMandHTFhmXzFRaFJtWlI5dWZuS3owbERlYmFxMGpLNnU0RkM0THNuR2RGRFFLLTdXblQyTXFvQjBfV1VHVzZ6RWpldnN0MW5OVWZkUUdGM0s4LU91eXhB?oc=5"
-    },
-    {
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": "Finland says it likely shot down an armed Russian cruise missile",
-      "category": "world",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5"
-    },
-    {
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "summary": "Stampede at Nigeria Christmas charity event kills 19",
-      "category": "world",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MzRzd5aEthYTRQMnlBQTFoU0FDLWQxdG1zRDdkeVJSelF2eVI1U2tZOHJyUVRVQl9tMVBKNnNGc0l0RDFpdUlWekFOS3NkbjZRSXFKbnNHVjdMbVJuNjBHRFVCbFc1dnk3YWJDVWxUZWo0S2stT0J2YThwZEhrcnZwWHZoSWUxblNuei1xUnZGSlpKcHZnaGNB0gGfAUFVX3lxTE9FZTBLcDRfczRtbDNfSXVEMnY3eFRwWi13bFcyRHlQb1cydXJSQms3SEhfckhCR2ZtOHIyYmJ1WllTWC1vTVVickpnMkRfM1VuY09ZVmhjT0ZoX095bGliZlJIaW1XLXlwVUowZTBFOExMRFluaDRDcGxTYjNwUTU4WjFVd0NGeUlRMW9WYy1ZTXZvSk91WjdlYXItWHZIdw?oc=5"
-    },
-    {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "category": "culture",
-      "sourceName": "BBC Culture",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "category": "world",
-      "sourceName": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
-      "summary": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "summary": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
       "category": "politics",
-      "sourceName": "The Hindu",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTNzWWw0cUtYUnpxX1ZNa0g2UzdETGdVc2QyeWlFOXRla0Y3eVJqbnNpekIzODEwUHBLS1VRdTdPTGRDRWRIVUlsMUwtdjFmN3dBVmdDWmJHdGVNVVpZQ2VHcjU4NWV3TUIzdjlLUWgtMU40Znd3UndnMXdhajlaSGMtSXBfTDRDSlgzMHZ0Mm9sNWhvLVA1VEh2cUs2dEtsZXBZLXhybk1raF9xanJKbmtEMNIBugFBVV95cUxPR2dvYWt0VWk1dUwtelRGdUNBd3JURmI4bE9aWTRSTzl3eW45RlNLWnVIV3I2Yk9DeHE2ZXk1QS1Lbm84V2p5RWJUTndwemdLem51RHJjWFRiZUd6bGpJMHZoRkE4VVVPUzZjd2RvQndLaVZDMFFKUlg2dS1zSlg0QkJDYnJ6c1ZkbE1rd01qRjVhVDVlNEx1dGszMy1FVEZGVG5VTkdfZ0ZHQWRMeXRlWEdxcmFrZFVodEE?oc=5"
+      "sourceName": "NPR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5"
     },
     {
-      "title": "President Tharman, PM Wong and other leaders send Christmas greetings, Singapore News",
-      "summary": "President Tharman, PM Wong and other leaders send Christmas greetings, Singapore News",
+      "title": "Temperature dips to 12 deg C as fresh cold wave sweeps Hong Kong",
+      "summary": "Temperature dips to 12 deg C as fresh cold wave sweeps Hong Kong",
       "category": "world",
-      "sourceName": "AsiaOne.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTkZoSWdjYjV3Z2ZPdTFHdDVSY3cwdjlhaktEb0w4ZGEtVGc1VDhFaHVsdWhHbk9uOGhpSFRxRURJUU9TV3MyNzZ4U1RJODFjSFlYZjgyLUp6cjR3SktKN1JrQkxEY2VXbkNqVk9oeWplbWRTV1ZCck14NHlfUC1XLU14ck5qZk1qM1c0?oc=5"
+      "sourceName": "The Straits Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblRvaWZ5Z1BuRjh6SGQtNV9vYXF4clFlU25RamhjSWRwYnJuSU9BaUQ3Q3ZTZHJYVGFYOUZhbXowc3Z0aVZTTUNVUFNlWDdNVUhTV1FhcHV1YWxqZlZoTnZPcGYzR1RLZF9LbTRCUTVuMG9ic182MXRqWm16bC1PeXRnRHE2NWdyTHphR1VvRDZReVJSNkQ0MDdDTUY3SVhITUh3dUliM21DWEow?oc=5"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "category": "politics",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
-    },
-    {
-      "title": "How is Iran exporting oil despite the US naval blockade?",
-      "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
-      "category": "world",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
-    },
-    {
-      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "category": "world",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss"
-    },
-    {
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": "Finland says it likely shot down an armed Russian cruise missile",
-      "category": "politics",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5"
-    },
-    {
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-      "category": "world",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "category": "world",
-      "sourceName": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "summary": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
       "category": "world",
       "sourceName": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5"
     },
     {
-      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "summary": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "category": "politics",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+      "category": "world",
       "sourceName": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5"
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+      "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
       "category": "world",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+      "sourceName": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5"
     },
     {
-      "title": "Anambra Sets 2027 HIV Agenda, Targets Measurable Impact",
-      "summary": "Anambra Sets 2027 HIV Agenda, Targets Measurable Impact",
+      "title": "US Slams Maldives Over Christmas Ban, Warns American Tourists",
+      "summary": "US Slams Maldives Over Christmas Ban, Warns American Tourists",
+      "category": "politics",
+      "sourceName": "NDTV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMm9GNDFvb2o0TmdUWlZUbnY5WXNQZ0pUSWktVWxBYXRUN1NvWmtNcUc2ZGdpZWVqZVVtRnkyRW9KSTJXejlOcHA0VUlZaHF2WHMzLXZsMjdBNE9IaENjb2MxWE9tbHdpekQ1UjBVMlBmY0tYUGlmSTJJV1RRWU04SU05a1p6WmE3RDhodmc4NktKUWdnYTN1TGhRTFcxZURXMmNz?oc=5"
+    },
+    {
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "summary": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
       "category": "world",
-      "sourceName": "Voice of Nigeria",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsc0c2SHlQbnRaVXJEZUlWZGRFU1BrZFN0d2tBUm5SbU11aGRYTGxuZUdrYl81Ti03NS05TmpOS1NSX3dSMlRhQmVlTHFVZld1ZkZrT0FCNF9vRW5WdWFKX01lSnRET3hxWlZ5RVJVRnNDamh2cm8wNXNETy13LTQ?oc=5"
+      "sourceName": "NPR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5"
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "category": "world",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Two kidnap victims freed after 32 days as troops kill bandits in Kogi",
+      "summary": "Two kidnap victims freed after 32 days as troops kill bandits in Kogi",
+      "category": "world",
+      "sourceName": "PM News Nigeria",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFQ1ZFFuQWlKaUtLVGV2S3FQaUhPcEVSZExrdEROc3NnUGUwZXVZLWEwWXJoa2hfVkZXR2l6TUVfR0VvVDVPOHg0b3k0YUpITmc3NVM4SEVUUnhsVkNCb0RGYk1aaERBVjE3X3JsdjhDWFlNRUhPMXhPSHBkakhIWkJQUWhfa2xPN0NKVG1zT3VwUjhaNjktNVBiOGN0OWNzRUhQSkt4YnJUdjg?oc=5"
+    },
+    {
+      "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "summary": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "category": "politics",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZ6dEx4UWhLb181UThJQTVzbHlsVUIwSTZKdXo2LUl5VTUwdkxBSnpEMGRaWWNzODh4OVFQaVVNZTdaWENoUmtOTHR3WXNQSlpscDBlNGc2bTRlTWk1QnpyOVR6LWV0N2dERG1vTk9rcHJBN0tKTEczbkJhX1lib05wVE9RM3ZG0gGOAUFVX3lxTFAxRlI4VU1ObGNRU0NSMFlJZzRMVy1kRWg3SGE2VDhhR2d6QXlYeU9NTEY0Y09lV3p3N1RlRkZldTl5MkRsTDc4a2I4dkxRZ281OEpqX0JOTnJHMVlEMTFnbER0YlBBZnoxOTE1ZzFtbTU2dWRfb0VrWkZfeGFNNm1TaGNKTWxKMERxb0tMRnc?oc=5"
+    },
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "category": "science",
+      "sourceName": "BBC Science",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "category": "economy",
+      "sourceName": "BBC Business",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Pastor Bolaji Idowu: Lagos police arrest Nigerian hairstylist Callistus Obinna ova failure to honour invitation on allegations wey involve H",
+      "summary": "Pastor Bolaji Idowu: Lagos police arrest Nigerian hairstylist Callistus Obinna ova failure to honour invitation on allegations wey involve Harvesters Church founder",
+      "category": "world",
+      "sourceName": "BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzcjM0Y2c4UjZIWWpnUW9iLVZRZF84QUJMMlJnUVN1NVpyX1A0ZzhHWnZTeVE3TF9SVTkyLVNXSldhSWRnT1UwbVhBWUlneWxkdzcwNHc2ZmxveVROd1HSAWNBVV95cUxOLWo2NTRiZ3pjYXlXQTlKdFpFYWxkLXJrYVNBX3BJaTFFV0xvM2RMdHRwNk5IR1IxNTNNTEZuRVEtWlhZRGV6OVIyWjkxYlZaNGhGV0pUeHp0Wkd2dDZrUngzWUE?oc=5"
+    },
+    {
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "summary": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "category": "world",
+      "sourceName": "NPR",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5"
     },
     {
       "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
@@ -136,81 +108,109 @@
       "sourceUrl": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-      "category": "world",
-      "sourceName": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-    },
-    {
-      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-      "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-      "category": "culture",
-      "sourceName": "BBC Culture",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": "Finland says it likely shot down an armed Russian cruise missile",
-      "category": "world",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5"
-    },
-    {
-      "title": "Potent US Christmas storm knocks out power and disrupts travel",
-      "summary": "Potent US Christmas storm knocks out power and disrupts travel",
-      "category": "world",
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
       "category": "economy",
       "sourceName": "BBC Business",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "summary": "This is a breaking news story.",
+      "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "summary": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
       "category": "world",
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
+      "sourceName": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZ6dEx4UWhLb181UThJQTVzbHlsVUIwSTZKdXo2LUl5VTUwdkxBSnpEMGRaWWNzODh4OVFQaVVNZTdaWENoUmtOTHR3WXNQSlpscDBlNGc2bTRlTWk1QnpyOVR6LWV0N2dERG1vTk9rcHJBN0tKTEczbkJhX1lib05wVE9RM3ZG0gGOAUFVX3lxTFAxRlI4VU1ObGNRU0NSMFlJZzRMVy1kRWg3SGE2VDhhR2d6QXlYeU9NTEY0Y09lV3p3N1RlRkZldTl5MkRsTDc4a2I4dkxRZ281OEpqX0JOTnJHMVlEMTFnbER0YlBBZnoxOTE1ZzFtbTU2dWRfb0VrWkZfeGFNNm1TaGNKTWxKMERxb0tMRnc?oc=5"
     },
     {
-      "title": "Potent US Christmas storm knocks out power and disrupts travel",
-      "summary": "Potent US Christmas storm knocks out power and disrupts travel",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "category": "world",
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5"
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-      "summary": "The UN names its first female Secretary-General — but only for two months.",
+      "title": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+      "summary": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+      "category": "world",
+      "sourceName": "CNA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1NLeHRMalgxUXdBN1JUbm40ak9nSFhZSUw3R18wcDBVeEwzRGtTUlU2QlBwdk1uUUFGclM3cUV6ZjdJN2lZY2JPdjR0bjcyUnZSQnlfWFNRRTZkMkZGVl96bFpsdnBNNEhxWlBnWHpmOHp1c3FmMkh6aXhhT2cyaXFqcWRYV0lRcmVxYU90aF9fcVlCSXNNU0tYdUl3Zw?oc=5"
+    },
+    {
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
       "category": "world",
       "sourceName": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
+      "sourceUrl": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     },
     {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "category": "science",
-      "sourceName": "BBC Science",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "summary": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "category": "world",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZ6dEx4UWhLb181UThJQTVzbHlsVUIwSTZKdXo2LUl5VTUwdkxBSnpEMGRaWWNzODh4OVFQaVVNZTdaWENoUmtOTHR3WXNQSlpscDBlNGc2bTRlTWk1QnpyOVR6LWV0N2dERG1vTk9rcHJBN0tKTEczbkJhX1lib05wVE9RM3ZG0gGOAUFVX3lxTFAxRlI4VU1ObGNRU0NSMFlJZzRMVy1kRWg3SGE2VDhhR2d6QXlYeU9NTEY0Y09lV3p3N1RlRkZldTl5MkRsTDc4a2I4dkxRZ281OEpqX0JOTnJHMVlEMTFnbER0YlBBZnoxOTE1ZzFtbTU2dWRfb0VrWkZfeGFNNm1TaGNKTWxKMERxb0tMRnc?oc=5"
     },
     {
-      "title": "Too early to pin runaway bus incident on mental health; current driver checks adequate: Experts",
-      "summary": "Too early to pin runaway bus incident on mental health; current driver checks adequate: Experts",
+      "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "summary": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "category": "world",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZ6dEx4UWhLb181UThJQTVzbHlsVUIwSTZKdXo2LUl5VTUwdkxBSnpEMGRaWWNzODh4OVFQaVVNZTdaWENoUmtOTHR3WXNQSlpscDBlNGc2bTRlTWk1QnpyOVR6LWV0N2dERG1vTk9rcHJBN0tKTEczbkJhX1lib05wVE9RM3ZG0gGOAUFVX3lxTFAxRlI4VU1ObGNRU0NSMFlJZzRMVy1kRWg3SGE2VDhhR2d6QXlYeU9NTEY0Y09lV3p3N1RlRkZldTl5MkRsTDc4a2I4dkxRZ281OEpqX0JOTnJHMVlEMTFnbER0YlBBZnoxOTE1ZzFtbTU2dWRfb0VrWkZfeGFNNm1TaGNKTWxKMERxb0tMRnc?oc=5"
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "category": "economy",
+      "sourceName": "BBC Business",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Several feared dead in Bauchi Government House Christmas stampede",
+      "summary": "Several feared dead in Bauchi Government House Christmas stampede",
+      "category": "world",
+      "sourceName": "Premium Times Nigeria",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWNaU3o1VmZBc05iRHpqcHB6ZjJTUmR2QmRRX3BMOUxSd1BmWUFqak5feENVZTZfQlVkUXhPTU9BdDJ5RG43ei1wSGFjYXRuTEpjUGxkeTBidkVSWHRtd3BvZGRsRE13YWlYVm5Pc3VReGZiN3cxYVVrOGNSMTgyWm5mQkdxaWFHcDJWc1NGSlBXTng2bmJFSHlRNFJWUHJFcy1ueXNnWUxfYUtHOURReTVZX0xaQmlKYUZmRzhOWQ?oc=5"
+    },
+    {
+      "title": "Bus driver who died after CTE rampage was father of two young children, supported son with autism",
+      "summary": "Bus driver who died after CTE rampage was father of two young children, supported son with autism",
       "category": "world",
       "sourceName": "The Straits Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWi1hUFYtVWtLa0JXV0F0dTdQRkZDNWNRbHVDSHFhVzBRcEJDR3J4aW9sdDdlUXl2OUlJVTlyRVd5MHFNZWVvZjRhZDBVeVU0b1JuYWxzNWpmNlJuT0w5X1BxRDZycmJEdEFZcnN5VHZVaE9LMEhNYjQ5NUxESGFNbDZmdVY5N2lUTWtLRTVPUUJCOFp3QU9tWkdDdi1DU3VMemMwSl9VaVFrM0ZIVGdDQkFGaEE1MXlVbE9sRE9QNDl4ZW1aaHhNcVctSTY?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3BxMFV4NzZwS1RGWU1PS2NTNjVDU1BvbDVPZkZZVXJLRG9jaHBpRWIyT3VMcEF4X2EzblhsdjVNY2dtS3ZsOGwtZ3Q5ZUZTaURfUm1KM1loeTlfR2FXVy1BMFhKazhqazU1Z3B6YWdOWVZOWXJiZ28zRTlSNm54TDhVSW8tM25Vb19SQVhoWllGVWE2emV4TjZHUGNnWFk0SUdlTWVOQ3RXZnpKWXBVNkZyN3ljRzFOV3lnS0ZxODhvM3NIbGhqbHlsTUhVRmN1?oc=5"
     },
     {
-      "title": "At least 8 dead, several feared trapped after explosion at illegal rat-hole coal mine in Meghalaya",
-      "summary": "At least 8 dead, several feared trapped after explosion at illegal rat-hole coal mine in Meghalaya",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "category": "world",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+      "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+      "category": "world",
+      "sourceName": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
+    },
+    {
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "category": "culture",
+      "sourceName": "BBC Culture",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+      "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
       "category": "politics",
-      "sourceName": "The Times of India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOVVvTDRrVGN0X29oLUFaMXdWenFpcThxV1FCcms5TmUwamR4cHZRcm5CNU1NVDVOWWcxYW9xY1NCOFhwLTloMTQ4aUFUY25taUM4ZFNVNHFJVUdFOVhSQmhXcXJabUM1bHJJTmw2TjJ3YzlvRHFSbmVFS3MxRmtIOU5jZk50MVRHYWd2ZTJUVkVRVFVyUXNNUUtIdDZoLTJYQ09NM3hsbGZrNm8xOXQwY0xvUHA4TmtiSWEtd2R4bzNVc2hLQ0Y1T1lpdjNVMndsWjlEQ1B4dWxub0NOWkdXdm1oYTBBanBqMzl6OXh5bG5mcVo4bzRhaGx2TTVSZURVV0tyUGtR?oc=5"
+      "sourceName": "NBC News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "category": "world",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
